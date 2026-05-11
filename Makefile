@@ -27,7 +27,7 @@ ps:
 format:
 	uv run ruff format .
 
-lint:
+check:
 	uv run ruff check .
 
 test:
