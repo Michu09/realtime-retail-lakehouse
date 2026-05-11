@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Environment
+.env
+*.env
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/simple_auth_manager_passwords.json.generated
+
+# Local data
+data/local_raw/
+data/tmp/
+*.parquet
+*.csv
+*.jsonl
+
+# Docker volumes / local runtime
+postgres_data/
+minio_data/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

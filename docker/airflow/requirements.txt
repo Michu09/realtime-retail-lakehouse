@@ -1,0 +1,8 @@
+apache-airflow-providers-postgres
+apache-airflow-providers-common-sql
+pyspark>=4.0.0
+boto3>=1.34.0
+faker>=25.0.0
+pydantic>=2.7.0
+pyyaml>=6.0.1
+psycopg2-binary>=2.9.9
