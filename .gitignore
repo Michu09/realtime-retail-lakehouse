@@ -20,6 +20,7 @@ data/tmp/
 *.parquet
 *.csv
 *.jsonl
+workflow.txt
 
 # Docker volumes / local runtime
 postgres_data/
